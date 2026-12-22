@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block title %}Sign in{% endblock %}{% block content %}
+<div class="auth-wrap"><div class="auth-aside"><span class="eyebrow">WELCOME BACK</span><h1>Your next<br><em>clear answer</em><br>starts here.</h1><p>Sign in to revisit your estimates and keep your information in one place.</p><span class="aside-flower">✳</span></div>
+<div class="auth-card"><span class="eyebrow">YOUR ACCOUNT</span><h2>Good to see you.</h2><p class="muted">Enter your details to continue.</p><form method="post"><label>Email address</label><input type="email" name="email" placeholder="you@example.com" required autocomplete="email"><label>Password</label><input type="password" name="password" placeholder="Your password" required autocomplete="current-password"><button class="button primary full">Sign in <span>↗</span></button></form><p class="form-foot">New to InsightCare? <a href="{{ url_for('register') }}">Create an account</a></p></div></div>
+{% endblock %}
